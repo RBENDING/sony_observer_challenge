@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Sony Machine Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 2rem;
+        }
+        h1 {
+            margin-bottom: 1rem;
+        }
+        table {
+            border-collapse: collapse;
+            min-width: 300px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 0.5rem 1rem;
+            text-align: left;
+        }
+        th {
+            background-color: #f0f0f0;
+        }
+        .state-cell {
+            font-weight: bold;
+        }
+        #status {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>Real-Time Machine Dashboard</h1>
+
+    <table id="machines-table">
+        <thead>
+            <tr>
+                <th>Machine Name</th>
+                <th>State</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr data-machine="Machine A">
+                <td>Machine A</td>
+                <td class="state-cell">IDLE</td>
+            </tr>
+            <tr data-machine="Machine B">
+                <td>Machine B</td>
+                <td class="state-cell">IDLE</td>
+            </tr>
+            <tr data-machine="Machine C">
+                <td>Machine C</td>
+                <td class="state-cell">IDLE</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div id="status">Connecting to WebSocket...</div>
+
+    <!-- Link to our JavaScript file -->
+    <script src="app.js"></script>
+</body>
+</html>
